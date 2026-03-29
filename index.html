@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fajar Yoga Borneo — Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Fraunces (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">[</span>FYB<span class="logo-bracket">]</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#services" class="nav-link">Layanan</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Hubungi Saya</a></li>
+      </ul>
+
+      <!-- Hamburger Button (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <!-- Decorative background blobs -->
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">✦ Web Developer & Learner</p>
+      <h1 class="hero-title reveal">
+        Halo, Saya<br />
+        <em>Fajar Yoga</em><br />
+        <span class="title-outline">Borneo</span>
+      </h1>
+      <p class="hero-desc reveal">
+        Website ini adalah ruang latihan saya — tempat mengasah skill 
+        <strong>web development</strong> dari nol hingga siap profesional.
+        Setiap baris kode adalah langkah menuju yang lebih baik.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#services" class="btn btn-primary">
+          <span>Lihat Layanan</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">Mulai Ngobrol</a>
+      </div>
+      <!-- Floating stat badges -->
+      <div class="hero-stats reveal">
+        <div class="stat-badge">
+          <span class="stat-num">12+</span>
+          <span class="stat-label">Proyek Latihan</span>
+        </div>
+        <div class="stat-badge">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Teknologi Dipelajari</span>
+        </div>
+        <div class="stat-badge">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Semangat Belajar</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Left: Visual card -->
+        <div class="about-visual reveal">
+          <div class="about-card">
+            <div class="about-avatar">
+              <div class="avatar-initials">FYB</div>
+              <div class="avatar-ring"></div>
+              <div class="avatar-ring ring-2"></div>
+            </div>
+            <div class="about-tag-cloud">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Responsive Design</span>
+              <span class="tag">Git</span>
+              <span class="tag">UI/UX</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Text -->
+        <div class="about-text">
+          <p class="section-label reveal">— Tentang Saya</p>
+          <h2 class="section-title reveal">
+            Belajar dengan<br /><em>Penuh Dedikasi</em>
+          </h2>
+          <p class="about-body reveal">
+            Nama saya <strong>Fajar Yoga Borneo</strong>, seorang web developer 
+            yang sedang dalam perjalanan mengembangkan skill di bidang 
+            pengembangan web. Website ini saya buat sebagai bagian dari 
+            latihan intensif untuk memahami HTML, CSS, dan JavaScript secara mendalam.
+          </p>
+          <p class="about-body reveal">
+            Saya percaya bahwa <em>konsistensi dan praktik langsung</em> adalah 
+            kunci untuk berkembang. Setiap project yang saya kerjakan adalah 
+            kesempatan untuk belajar hal baru dan mengasah kemampuan yang sudah ada.
+          </p>
+          <div class="about-highlights reveal">
+            <div class="highlight-item">
+              <div class="highlight-icon">🎯</div>
+              <div>
+                <strong>Goal-Oriented</strong>
+                <p>Fokus pada hasil yang terukur</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">📚</div>
+              <div>
+                <strong>Terus Belajar</strong>
+                <p>Selalu update dengan teknologi terbaru</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal">— Layanan</p>
+        <h2 class="section-title reveal">Apa yang Bisa<br /><em>Saya Kerjakan</em></h2>
+        <p class="section-desc reveal">
+          Berikut adalah beberapa layanan dan keahlian yang sedang saya 
+          kembangkan sebagai bagian dari perjalanan belajar web development.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+            </svg>
+          </div>
+          <h3>Frontend Development</h3>
+          <p>Membangun antarmuka website yang responsif dan interaktif menggunakan HTML, CSS, dan JavaScript murni tanpa framework.</p>
+          <ul class="card-skills">
+            <li>HTML5 Semantic</li>
+            <li>CSS3 & Flexbox/Grid</li>
+            <li>Vanilla JavaScript</li>
+          </ul>
+          <div class="card-arrow">→</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
+            </svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Merancang tampilan yang tidak hanya indah secara visual, tetapi juga nyaman digunakan oleh pengguna (user-friendly).</p>
+          <ul class="card-skills">
+            <li>Layout & Komposisi</li>
+            <li>Color Theory</li>
+            <li>Responsive Design</li>
+          </ul>
+          <div class="card-arrow">→</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/>
+            </svg>
+          </div>
+          <h3>Landing Page</h3>
+          <p>Membuat halaman landing yang konversi tinggi, cepat dimuat, dan menarik perhatian pengunjung sejak detik pertama.</p>
+          <ul class="card-skills">
+            <li>Optimasi Performa</li>
+            <li>Animasi & Transisi</li>
+            <li>Cross-browser Compatible</li>
+          </ul>
+          <div class="card-arrow">→</div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3>Portfolio Website</h3>
+          <p>Membangun website portfolio yang menonjolkan karya dan keahlian secara profesional untuk keperluan karir dan personal branding.</p>
+          <ul class="card-skills">
+            <li>Personal Branding</li>
+            <li>Showcase Projects</li>
+            <li>SEO Friendly</li>
+          </ul>
+          <div class="card-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="testimonials-bg"></div>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal">— Testimoni</p>
+        <h2 class="section-title reveal">Apa Kata<br /><em>Mereka</em></h2>
+      </div>
+
+      <div class="testi-grid">
+        <!-- Testi 1 -->
+        <div class="testi-card reveal">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">
+            Fajar sangat bersemangat dalam belajar. Proyek-proyek latihannya 
+            selalu rapi dan terstruktur. Dia pasti akan berkembang menjadi developer yang handal!
+          </p>
+          <div class="testi-author">
+            <div class="author-avatar">AN</div>
+            <div>
+              <strong>Ahmad Nugroho</strong>
+              <span>Senior Web Developer</span>
+            </div>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+
+        <!-- Testi 2 -->
+        <div class="testi-card reveal testi-featured">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">
+            Kode yang ditulis Fajar bersih, mudah dibaca, dan well-commented. 
+            Skill HTML/CSS-nya sudah sangat solid untuk level pemula. Keep it up!
+          </p>
+          <div class="testi-author">
+            <div class="author-avatar">SR</div>
+            <div>
+              <strong>Siti Rahayu</strong>
+              <span>UI/UX Designer</span>
+            </div>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+
+        <!-- Testi 3 -->
+        <div class="testi-card reveal">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">
+            Saya kagum dengan dedikasi Fajar dalam latihan web development. 
+            Website yang dibuatnya sudah terlihat profesional dan responsif di semua device.
+          </p>
+          <div class="testi-author">
+            <div class="author-avatar">BW</div>
+            <div>
+              <strong>Budi Wicaksono</strong>
+              <span>Tech Mentor</span>
+            </div>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Left: Info -->
+        <div class="contact-info">
+          <p class="section-label reveal">— Kontak</p>
+          <h2 class="section-title reveal">Mari Kita<br /><em>Terhubung</em></h2>
+          <p class="contact-desc reveal">
+            Punya ide proyek, pertanyaan, atau sekadar ingin ngobrol soal 
+            web development? Jangan ragu untuk menghubungi saya!
+          </p>
+          <div class="contact-links reveal">
+            <a href="mailto:fajar@example.com" class="contact-link">
+              <span class="link-icon">✉</span>
+              <span>fajar@example.com</span>
+            </a>
+            <a href="#" class="contact-link">
+              <span class="link-icon">🌐</span>
+              <span>github.com/fajaryogaborneo</span>
+            </a>
+            <a href="#" class="contact-link">
+              <span class="link-icon">💼</span>
+              <span>linkedin.com/in/fajaryogaborneo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" placeholder="Nama Anda" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu di sini..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Kirim Pesan</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess">
+              ✅ Pesan terkirim! Terima kasih, saya akan segera menghubungi Anda.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-bracket">[</span>FYB<span class="logo-bracket">]</span>
+          </a>
+          <p>Website latihan pengembangan skill<br />web development oleh Fajar Yoga Borneo.</p>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#about">Tentang Saya</a></li>
+            <li><a href="#services">Layanan</a></li>
+            <li><a href="#testimonials">Testimoni</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Teknologi</h4>
+          <ul>
+            <li><a href="#">HTML5</a></li>
+            <li><a href="#">CSS3</a></li>
+            <li><a href="#">JavaScript</a></li>
+            <li><a href="#">Responsive Design</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 <strong>Fajar Yoga Borneo</strong>. Dibuat dengan ❤ sebagai proyek latihan web development.</p>
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
